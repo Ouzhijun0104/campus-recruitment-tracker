@@ -1,0 +1,29 @@
+[
+  {
+    "company": "Example Trading Group",
+    "title": "Foreign Trade Trainee",
+    "city": "苏州",
+    "majors": ["国际经济与贸易", "英语"],
+    "deadline": "2026-12-31",
+    "url": "https://example.com/jobs/1",
+    "status": "open"
+  },
+  {
+    "company": "Example Bank",
+    "title": "Management Trainee",
+    "city": "成都",
+    "majors": [],
+    "deadline": "2026-12-16",
+    "url": "https://example.com/jobs/2",
+    "status": "open"
+  },
+  {
+    "company": "Example Chemicals",
+    "title": "Process Engineer",
+    "city": "南京",
+    "majors": ["化学工程与工艺"],
+    "deadline": "2027-01-15",
+    "url": "https://example.com/jobs/3",
+    "status": "open"
+  }
+]
